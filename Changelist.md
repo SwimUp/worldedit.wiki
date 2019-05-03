@@ -17,9 +17,9 @@ Russian and English translation (see below) // Русская и английс�
 	* Беженец
 	* Лагерь заключенных
 - Добавлены кнопки "Установить горы на всю карту" и "Установить горы на все тайлы выбранного биома" @suggestion by @Temenat
-- Увдомления о совершенных действиях
+- Уведомления о совершенных действиях
 - Редактирование надписей @suggestion by @Nachalas
-- Вадные изменения в системе шаблонов!!!: теперь шаблоны находятся в папке с сохранениями, в папке WorldTemplates.
+- Важные изменения в системе шаблонов!!!: теперь шаблоны находятся в папке с сохранениями, в папке WorldTemplates.
 Формат: внутри папка <WorldTemplatesName>, в ней 2 файла:
 	- информация о шаблоне info.xml
 	- шаблон <file>.rws
@@ -39,7 +39,7 @@ set hotkeys for the menu;
 	* Refugee
 	* Prison camp
 - Added buttons "Set mountains to the whole map" and "Set mountains on all tiles of the selected biome" @suggestion by @Temenat
-- Attitudes about the actions performed
+- Action Notifications
 - Global labels editor @suggestion by @Nachalas
 - Important changes in the template system !!!: now the templates are located in the save folder, in the WorldTemplates folder.
 Format: inside the folder <WorldTemplatesName>, there are 2 files in it:
