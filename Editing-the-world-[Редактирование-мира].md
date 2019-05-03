@@ -1,4 +1,24 @@
-# Редактирование мира
+# Editing the world [EN]
+
+***
+
+### ** To correctly display the tile graphics, first place the biomes, and then the mountains. <br> This is required only until you click "Update Tiles". **
+
+## Main Editor Interface
+- Update tiles - update all layers in the world. <br>
+This causes a complete recalculation of all layers, so with large map sizes this may take several seconds. <br>
+Use this to "pin" intermediate changes (for example, when you made a piece of the world)
+
+- Update layer - update the selected layer. <br>
+Allows you to select a specific layer for updates (the most heavy Terrain)
+
+- Immediate updates - automatically update layers when the tile changes. <br>
+If enabled, then when installing a biome, the mountains will be called to update layers, which will allow you to see the changes in the graph immediately. <br>
+Updating a terrain layer through this function is different from updating a layer via "Update Layer" or "Update Tiles", it does not load the system so much.
+
+***
+
+# Редактирование мира [RU]
 
 ***
 
