@@ -2,6 +2,29 @@
 
 Russian and English translation (see below) // Русская и английская версия перевода(смотрите ниже)
 
+## v0.7
+[EN]
+- The bottom panel is back, you can turn it off in the settings
+- Now if the editor is included "everywhere", then it will work in the loaded saves too
+- A full patch for Realistic planets: now the choice of a template and the status of the editor can be selected directly in the setup
+of the world.
+Known problem: if you select a planet type other than the standard one, the “Immediate update” does not work.
+I don `t know why, the problem is somewhere in the Realistic planets tile settings.
+- Full integration with Edb prepare carefull
+- Editor of generated rocks and caves in tiles;
+- Updated editor of the parameters of tiles;
+
+[RU]
+- Нижняя панель вернута, её можно отключить в настройках
+- Теперь если включен редактор "везде", то он будет работать и в загруженных сохранениях тоже
+- Полноценный патч для Realistic planets: теперь выбор шаблона и статус редактора можно выбрать непосредственно при настроке
+мира. 
+Известная проблема: если выбрать тип планеты кроме стандартного, то "Немедленное обновление" не работает. 
+Я незнаю почему, проблема где-то в настройках тайлов Realistic planets.
+- Полная интеграция с Edb prepare carefull
+- Редактор генерируемых пород и пещер у тайлов;
+- Обновленный редактор параметров тайлов;
+
 ## v0.6
 [RU]
 - Добавлены настройки мода: можно включить постоянный режим для редактора(временный патч для relastic planets и других подобных модов), 
